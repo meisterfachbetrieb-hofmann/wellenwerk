@@ -1,10 +1,10 @@
 {
  "stance": "defensiv",
  "regime": "unter",
- "rsi_zone": "unter30",
+ "rsi_zone": "mitte",
  "pivots": 45,
  "target_hit": false,
- "price": 53607.36,
+ "price": 55428.36,
  "swing": {
   "id": "847-943",
   "up": true,
@@ -15,10 +15,10 @@
  },
  "signals": {
   "trend": -1,
-  "rsi": 1,
+  "rsi": 0,
   "mom": -1,
   "fib": -1,
   "vol": -1
  },
- "ts": "2026-11-29T10:14:06.645044+00:00"
+ "ts": "2026-11-29T19:10:16.392696+00:00"
 }
